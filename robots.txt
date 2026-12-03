@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /_scheduled/
+Disallow: /scripts/
 
 Sitemap: https://samediaempire.com/sitemap.xml

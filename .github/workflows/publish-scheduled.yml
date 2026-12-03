@@ -1,0 +1,35 @@
+name: Publish scheduled blog posts
+
+on:
+  schedule:
+    - cron: '0 3 * * *'   # every day 09:00 Bangladesh time
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: publish-scheduled
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish posts that are due
+        run: python3 scripts/publish_scheduled.py
+      - name: Commit, push and rebuild the site
+        env:
+          GH_TOKEN: ${{ github.token }}
+          BOT_NAME: github-actions[bot]
+          BOT_ID: '41898282'
+        run: |
+          if [ -z "$(git status --porcelain)" ]; then echo "Nothing due today"; exit 0; fi
+          git config user.name "$BOT_NAME"
+          git config user.email "${BOT_ID}+${BOT_NAME}@users.noreply.github.com"
+          git add -A
+          git commit -m "Publish scheduled blog post"
+          git push
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages build request failed; the push still triggers a build"
