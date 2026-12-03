@@ -31,7 +31,7 @@ section{padding-block:56px}
 .bar{position:sticky;top:14px;z-index:20;margin-top:14px}
 .bar .glass{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:10px 12px 10px 14px;border-radius:999px}
 .brand{display:flex;align-items:center;gap:11px;text-decoration:none;color:var(--ink)}
-.mark{width:38px;height:38px;border-radius:13px;display:grid;place-items:center;background:linear-gradient(145deg,#12938A,#0A5F59);color:#fff;font-family:var(--serif);font-size:17px;font-weight:600;box-shadow:0 8px 18px -8px rgba(10,95,89,.7)}
+.mark{width:38px;height:38px;display:block;border-radius:11px;box-shadow:0 8px 18px -8px rgba(10,95,89,.7)}
 .brand b{font-family:var(--serif);font-weight:600;font-size:18px;letter-spacing:-.01em}
 .bar nav{display:flex;align-items:center;gap:6px;font-size:15px;font-weight:700}
 .bar nav a{color:var(--ink-2);text-decoration:none;padding:9px 14px;border-radius:999px}
@@ -81,13 +81,15 @@ section{padding-block:56px}
 
 /* team */
 .people{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}
-.person{padding:26px 24px}
+.person{padding:12px 12px 22px}
+.ph{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:20px;margin-bottom:18px;background:var(--teal-soft);box-shadow:0 18px 34px -22px rgba(10,95,89,.7)}
+.person>div{padding:0 10px}
 .av{width:72px;height:72px;border-radius:24px;display:grid;place-items:center;font-family:var(--serif);font-size:25px;font-weight:600;color:#fff;background:linear-gradient(145deg,#12938A,#0A5F59);box-shadow:0 10px 20px -10px rgba(10,95,89,.75);margin-bottom:18px;object-fit:cover}
 .person b{display:block;font-family:var(--serif);font-weight:500;font-size:24px;letter-spacing:-.02em;line-height:1.1}
 .person i{display:inline-block;font-style:normal;margin-top:9px;padding:2px 11px;border-radius:999px;font-size:13.5px;font-weight:800;background:var(--teal-soft);color:var(--teal-deep)}
 .team .also{color:var(--ink-2);font-size:16px;margin-top:22px}
 
-/* notes */
+/* blog */
 .note{display:grid;grid-template-columns:150px 1fr;gap:24px;margin-top:18px;padding:28px 30px;text-decoration:none;color:var(--ink);transition:background .15s,transform .15s}
 .note:hover{background:var(--glass-strong);transform:translateY(-2px)}
 .note time{color:var(--ink-3);font-size:15px;font-weight:700;padding-top:6px}
@@ -102,7 +104,7 @@ section{padding-block:56px}
 footer{padding-block:26px 46px;color:var(--ink-3);font-size:14.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--ink-2)}
 
-/* notes index + article */
+/* blog index + article */
 .pagehead{padding-block:70px 8px}
 .pagehead h1{font-size:clamp(38px,6vw,68px);max-width:18ch}
 .pagehead p{font-size:19px;color:var(--ink-2);margin-top:22px}
@@ -127,7 +129,9 @@ footer a{color:var(--ink-2)}
   .build .panel{grid-template-columns:1fr}.build .panel>div{padding:24px 22px}.build .panel>div+div{border-left:0;border-top:1px solid var(--hair)}
   .get .grid{grid-template-columns:1fr}.get ul{padding:6px 22px}.rule{min-height:0;padding:28px 24px}
   .buy .card{grid-template-columns:1fr;padding:30px 24px}
-  .people{grid-template-columns:1fr}
+  .people{grid-template-columns:1fr;gap:14px}
+  .person{display:grid;grid-template-columns:116px 1fr;gap:18px;align-items:center;padding:12px}
+  .person .ph{margin:0;border-radius:16px}.person>div{padding:0}
   .note{grid-template-columns:1fr;gap:6px;padding:22px}
   .contact .card{padding:30px 22px}
   .post{padding:28px 22px}
