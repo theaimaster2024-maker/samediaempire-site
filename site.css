@@ -137,4 +137,27 @@ footer a{color:var(--ink-2)}
   .post{padding:28px 22px}
 }
 @media (max-width:520px){.wrap{padding-inline:18px}section{padding-block:40px}}
+
+/* blog covers */
+.note.has-cover{grid-template-columns:150px 1fr 220px;align-items:center}
+.note .cover{grid-column:3;grid-row:1;width:100%;height:auto;aspect-ratio:1200/630;object-fit:cover;border-radius:14px;border:1px solid var(--hair)}
+/* comments */
+.comments{margin-block:0 40px}
+.comments h2{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.c-count{font-family:var(--sans,inherit);font-size:15px;font-weight:700;color:var(--ink-3)}
+.c-item{padding:18px 0;border-top:1px solid var(--hair)}
+.c-head{display:flex;gap:12px;align-items:baseline;margin-bottom:6px}
+.c-head time{color:var(--ink-3);font-size:14px}
+.c-item p{margin:0;font-size:17px;line-height:1.6;white-space:pre-line}
+.c-reply{margin:12px 0 0 18px;padding:12px 16px;border-left:3px solid var(--teal);background:rgba(10,95,89,.06);border-radius:0 12px 12px 0}
+.c-reply b{color:var(--teal);font-size:14px}
+.c-form{display:grid;gap:14px;margin-top:18px;padding-top:20px;border-top:1px solid var(--hair)}
+.c-form label{display:grid;gap:6px;font-weight:700;font-size:15px}
+.c-form input,.c-form textarea{font:inherit;font-weight:400;font-size:16px;padding:12px 14px;border-radius:14px;border:1px solid var(--hair);background:rgba(255,255,255,.75);color:var(--ink);resize:vertical}
+.c-form input:focus,.c-form textarea:focus{outline:2px solid var(--teal);outline-offset:1px}
+.c-form .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.c-actions{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.c-note{color:var(--ink-3);font-size:14px}
+.c-note.ok{color:var(--teal);font-weight:700}
+@media (max-width:860px){.note.has-cover{grid-template-columns:1fr}.note .cover{grid-column:auto;grid-row:auto;order:-1}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
