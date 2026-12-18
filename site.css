@@ -103,8 +103,6 @@ section{padding-block:56px}
 .mail:hover{text-decoration:underline}
 footer{padding-block:26px 46px;color:var(--ink-3);font-size:14.5px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 footer a{color:var(--ink-2)}
-.social{margin:22px 0 0;font-size:15.5px;color:var(--ink-2)}
-.social a{font-weight:700;margin-left:12px}
 .foot-links{display:flex;gap:18px;flex-wrap:wrap}
 
 /* blog index + article */
@@ -166,3 +164,21 @@ footer a{color:var(--ink-2)}
 .c-note.ok{color:var(--teal);font-weight:700}
 @media (max-width:860px){.note.has-cover{grid-template-columns:1fr;grid-template-rows:none;row-gap:10px}.note.has-cover .cover,.note.has-cover time,.note.has-cover>div{grid-column:1;grid-row:auto}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* social icons */
+.social{margin:30px 0 0;padding-top:24px;border-top:1px solid var(--hair);font-size:15.5px;color:var(--ink-2)}
+.soc-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:14px}
+.soc-pill{display:inline-flex;align-items:center;gap:10px;padding:11px 20px 11px 14px;border-radius:999px;background:var(--glass-strong);border:1px solid var(--glass-line);color:var(--ink);font-weight:700;text-decoration:none;box-shadow:var(--shadow);transition:transform .18s,background .18s,color .18s,box-shadow .18s}
+.soc-pill svg{width:22px;height:22px;fill:currentColor;flex:none}
+.soc-pill.fb svg{fill:#1877F2}
+.soc-pill:hover{transform:translateY(-2px);color:#fff}
+.soc-pill.fb:hover{background:#1877F2;box-shadow:0 14px 26px -12px rgba(24,119,242,.8)}
+.soc-pill.x:hover{background:#0F1419;box-shadow:0 14px 26px -12px rgba(15,20,25,.7)}
+.soc-pill:hover svg{fill:#fff}
+.socials{display:inline-flex;gap:10px;align-items:center}
+.soc{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--glass-strong);border:1px solid var(--glass-line);box-shadow:var(--shadow);color:var(--ink-2);transition:transform .18s,background .18s,color .18s}
+.soc svg{width:18px;height:18px;fill:currentColor}
+.soc:hover{transform:translateY(-2px);color:#fff}
+.soc.fb:hover{background:#1877F2}
+.soc.x:hover{background:#0F1419}
+footer{align-items:center}
